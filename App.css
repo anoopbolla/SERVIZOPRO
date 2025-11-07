@@ -1,0 +1,82 @@
+/* src/app.css - simple UrbanClinik-like styling */
+
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f3f6fb;
+  color: #0f172a;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 0 16px;
+}
+
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 16px;
+  background:#06283d;
+  color:white;
+  margin-bottom:12px;
+  border-radius:8px;
+}
+
+.navbar .logo { font-weight:700; font-size:18px; letter-spacing:0.6px; }
+.navbar a { color:#cfe8ff; text-decoration:none; margin-left:12px; font-size:14px; }
+.navbar .right { display:flex; align-items:center; gap:8px; }
+
+.card {
+  background:white;
+  padding:16px;
+  border-radius:12px;
+  box-shadow: 0 10px 24px rgba(10,20,40,0.06);
+  margin-bottom:12px;
+}
+
+/* auth */
+.auth-container {
+  max-width:480px;
+  margin:36px auto;
+  padding:20px;
+}
+
+.auth-container input, .auth-container select {
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  border-radius:8px;
+  border:1px solid #e6eef6;
+}
+
+.button {
+  padding:10px 14px;
+  background:#0ea5e9;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:12px;
+}
+
+/* service grid */
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px;
+}
+
+.service-card {
+  padding:12px;
+  border-radius:10px;
+  background:linear-gradient(180deg,#fff,#fbfcff);
+  border:1px solid #e8f0fb;
+}
+
+/* stat grid */
+.stat-grid { display:flex; gap:12px; margin-top:12px; flex-wrap:wrap; }
+.stat-card { flex:1; padding:12px; border-radius:10px; background:#fff; text-align:center; }
+
+/* small helpers */
+.small { font-size:13px; color:#475569; }
